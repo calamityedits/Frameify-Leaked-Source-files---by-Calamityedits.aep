@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  
+<!-- Mirrored from https://frameify-app.pages.dev/assets/assets/aePresetConversion-F-Wxf983.js by HTTrack Website Copier/3.x [XR&CO], Thu, 10 Dec 2026 21:35:11 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8" />
+    <!--
+      viewport-fit=cover lets the layout reach under the notch and the home
+      indicator; the safe-area insets in theme.css put the padding back where
+      it is actually needed. Page zoom is locked because this is an editor full
+      of pinch and drag gestures, and an accidental zoom strands the controls.
+      Layers of the lock: this tag (Android, and iOS focus zoom), touch-action
+      in theme.css (pinch and double-tap), ui/zoomGuard.ts (Safari's gesture
+      events, trackpad pinch), and 16px fields on touch screens. System-level
+      zoom (iOS Accessibility Zoom, Android magnification) still works.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#08060f" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Search. The title and description are what Google shows in results;
+         every absolute URL below must change together if the domain does
+         (also public/robots.txt and public/sitemap.xml). -->
+    <title>Calamify – Online Video &amp; Motion Editor for Reels, TikTok, Shorts</title>
+    <meta name="description" content="Free browser video and motion editor for short-form creators. 9:16 vertical presets for TikTok, Reels and Shorts, keyframes, effects, After Effects and CapCut shortcuts, MP4 export. No install." />
+    <link rel="canonical" href="../../index.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <!-- Google Search Console: replace the content value with the token from
+         Settings > Ownership verification > HTML tag, then deploy. -->
+    <meta name="google-site-verification" content="REPLACE_WITH_YOUR_SEARCH_CONSOLE_TOKEN" />
+
+    <link rel="manifest" href="../../manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/icon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../../icons/icon-192.png" />
+
+    <!-- iOS has no manifest support worth relying on: standalone mode, the
+         status bar style and the home-screen icon all come from these. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Calamify" />
+    <link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png" />
+
+    <!-- Link previews. Scrapers do not resolve relative URLs reliably, so the
+         image and page URLs are absolute. og-image.png is 1200x630. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Calamify" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="../../index.html" />
+    <meta property="og:title" content="Calamify – Online Video &amp; Motion Editor for Reels, TikTok, Shorts" />
+    <meta property="og:description" content="Edit short-form video and motion graphics in your browser: vertical 9:16 presets, keyframes, effects, After Effects and CapCut shortcuts, MP4 export." />
+    <meta property="og:image" content="../../og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Calamify browser video and motion editor" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Calamify – Online Video &amp; Motion Editor for Reels, TikTok, Shorts" />
+    <meta name="twitter:description" content="Edit short-form video and motion graphics in your browser: vertical 9:16 presets, keyframes, effects, After Effects and CapCut shortcuts, MP4 export." />
+    <meta name="twitter:image" content="../../og-image.png" />
+    <meta name="twitter:image:alt" content="Calamify browser video and motion editor" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "@id": "https://frameify-app.pages.dev/#app",
+        "name": "Calamify",
+        "url": "https://frameify-app.pages.dev/",
+        "description": "Browser-based video and motion editor for short-form creators, with vertical presets for TikTok, Instagram Reels and YouTube Shorts, keyframe animation, effects and MP4 export.",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Video editor",
+        "operatingSystem": "Any (web browser): Windows, macOS, Linux, ChromeOS, Android, iOS",
+        "browserRequirements": "Requires JavaScript and a modern browser such as Chrome, Edge, Safari or Firefox.",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "image": "https://frameify-app.pages.dev/og-image.png",
+        "screenshot": "https://frameify-app.pages.dev/og-image.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/OnlineOnly"
+        },
+        "featureList": [
+          "Vertical 9:16 presets for TikTok, Instagram Reels and YouTube Shorts",
+          "Landscape, square, 4:5, 3:4 and 21:9 canvas presets",
+          "Multi-track timeline with split, trim, speed and audio controls",
+          "Keyframe animation with a graph editor",
+          "After Effects-style effects, precomps and preset import",
+          "After Effects and CapCut keyboard shortcut schemes",
+          "Beat-synced editing",
+          "Chroma key and AI background removal",
+          "Motion tracking",
+          "MP4 export up to 4K and 120 fps",
+          "Installable app that works offline",
+          "Projects and media stay on your device"
+        ]
+      }
+    </script>
+
+    <!-- Styles the crawler fallback in #root only. theme.css arrives with the
+         bundle, so without these the fallback would flash unstyled. -->
+    <style>
+      body { background: #08060f; }
+      .seo-fallback { box-sizing: border-box; max-width: 720px; margin: 0 auto; padding: 48px 20px; color: #e8e6df; background: #08060f; font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .seo-fallback h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 12px; }
+      .seo-fallback h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+      .seo-fallback p, .seo-fallback ul { margin: 0 0 12px; color: #c9c6bc; }
+      .seo-fallback a { color: #f0f0ea; }
+    </style>
+    <script type="module" crossorigin src="../app-Cu_3JFR0.js"></script>
+    <link rel="modulepreload" crossorigin href="../cutTransitions-DKwH-Wf-.js">
+    <link rel="modulepreload" crossorigin href="../react-CIP6LD3P.js">
+    <link rel="stylesheet" crossorigin href="../app-BQtXXcWj.css">
+  </head>
+  <body>
+    <!-- Installed iOS apps draw underneath the status bar. Keep that region
+         opaque while headers and dialogs stay inside the safe area. -->
+    <div class="standalone-status-bar" aria-hidden="true"></div>
+    <!-- The fallback is what crawlers and no-JavaScript visitors read. React's
+         createRoot replaces everything inside #root on first render, so it
+         never coexists with the editor. Keep it in step with the JSON-LD. -->
+    <div id="root">
+      <main class="seo-fallback">
+        <h1>Calamify: online video and motion editor for short-form creators</h1>
+        <p>Calamify is a free video and motion graphics editor that runs in your browser. Cut, animate and export vertical videos for TikTok, Instagram Reels and YouTube Shorts on a laptop, tablet or phone, with nothing to install.</p>
+
+        <h2>Vertical video presets for TikTok, Reels and Shorts</h2>
+        <p>Start from a 1080×1920 (9:16) portrait canvas, or switch to landscape 16:9, square 1:1, feed 4:5, portrait 3:4, classic 4:3 or cinema 21:9. Export MP4 at 720p, 1080p, 1440p or 4K, up to 120 frames per second.</p>
+
+        <h2>Keyframes, effects and motion controls</h2>
+        <ul>
+          <li>Multi-track timeline with split, trim, speed ramps and audio</li>
+          <li>Keyframe animation with a graph editor for easing</li>
+          <li>After Effects-style effects, precomps and preset import</li>
+          <li>Beat-synced edits, chroma key and AI background removal</li>
+          <li>Motion tracking, text, shapes and pen paths</li>
+        </ul>
+
+        <h2>After Effects and CapCut keyboard shortcuts</h2>
+        <p>Pick the shortcut scheme you already know. Calamify includes CapCut-style and After Effects keymaps for splitting, frame stepping, layer selection, keyframe navigation and timeline zoom.</p>
+
+        <h2>Private, installable and offline-ready</h2>
+        <p>Your projects and media stay on your device instead of being uploaded. Install Calamify as an app and keep editing offline.</p>
+
+        <p><a href="../../index.html">Open the Calamify editor</a>. JavaScript is required to run the editor.</p>
+      </main>
+    </div>
+
+  </body>
+
+<!-- Mirrored from https://frameify-app.pages.dev/assets/assets/aePresetConversion-F-Wxf983.js by HTTrack Website Copier/3.x [XR&CO], Thu, 10 Dec 2026 21:35:11 GMT -->
+</html>
