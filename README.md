@@ -1,6 +1,7 @@
 -- Give calamityedits.aep Credits for the files if used for your own site.
 
 
+Preview: https://frameify-apppages.vercel.app/
 # How to Run Frameify Locally
 
 Follow these steps to run Frameify on your own computer.
